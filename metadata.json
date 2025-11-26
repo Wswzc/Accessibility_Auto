@@ -1,0 +1,5 @@
+{
+  "name": "A11yGuard AI",
+  "description": "An intelligent accessibility automation dashboard that performs static analysis on code and generates automated Playwright/Axe test scripts using Gemini 2.5.",
+  "requestFramePermissions": []
+}
